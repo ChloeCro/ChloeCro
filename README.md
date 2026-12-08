@@ -15,7 +15,7 @@ I started out in **NLP** 🗣️ and these days I'm all about **LLMs and GenAI**
 Outside of work, I’m constantly exploring new technologies and developing my skills through personal projects. Some of my favorite activities include:
 - **3D Modelling and Printing**: Crafting and bringing digital designs to life using 3D printers 🖨️
 - **Gaming**: Unwinding with video games, from strategy to adventure
-- **Personal Coding Projects**: Experimenting with AI, NLP, and keeping up to date with the latest tech developments 📈
+- **Personal Coding Projects**: Experimenting with AI, Game Development and keeping up to date with the latest tech developments 📈
 
 #### Let's connect!
 [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://www.linkedin.com/in/chloecrombach/)
