@@ -3,7 +3,7 @@ I'm **Chloé**, a Data Scientist from Maastricht, The Netherlands.
 
 ### My Interests and Background 🚀
 
-I'm passionate about **data science**, with a special focus on **Natural Language Processing (NLP)** 🗣️
+I started out in **NLP** 🗣️ and these days I'm all about **LLMs and GenAI** 🤖, and keeping up with the latest AI developments (there's always something new!)
 
 ### Work Experience 💼
 
