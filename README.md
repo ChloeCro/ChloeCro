@@ -1,5 +1,5 @@
 ### Hi there <img src="https://emojis.slackmojis.com/emojis/images/1643515231/12491/waveboi.gif?1643515231" width="25"/>
-I'm **Chloé**, a Data Scientist from Maastricht, The Netherlands.
+I'm **Chloé**, a AI Engineer and Data Scientist from Maastricht, The Netherlands.
 
 ### My Interests and Background 🚀
 
